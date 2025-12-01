@@ -22,6 +22,12 @@ const TestimonialsSection = () => {
       role: 'Professional Golfer & Caddy',
       content: 'I have known Jason since we were both five years old. His ability to transform his game, understand the golf swing, and simplify it for others is quite extraordinary. He has an uncanny ability to use his experience to teach both beginners and experienced players, and as a professional former golfer and caddy, that ease of communication can\'t be understated.',
       rating: 5
+    },
+    {
+      name: 'Braden Rhein',
+      role: 'Student',
+      content: 'Working with Hen House really improved my game!',
+      rating: 5
     }
   ]
 
